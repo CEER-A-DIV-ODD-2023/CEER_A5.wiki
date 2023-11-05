@@ -4,7 +4,7 @@ SCRAP DEALS WANTS A MACHINE TO SORT DIFFERENT SCRAP MATERIALS
 ## 1.1 Question and answers
 |SL.NO|QUESTION|ANSWERS|OBJECTIVES|FUNCTIONS|CONSTRAINTS|
 |-----|--------|-------|----------|---------|-----------|
-|1.|TO CHECK THE QUALITY OF PRODUCT|GOOD QUALITY|YES|----|----|
+|1.|do you need any servicing on yearly basis|twice a year|YES|----|----|
 |2.|WHAT SHOULD BE WEIGHT OF MACHINE|7 KG|----|----|YES|
 |3.|WHAT IS YOURE BUDGET|3000|----|-----|YES|
 |4.|MAINTAINENECE|IT SHOULD HAVE A VERY LOW MAINTAINENCE|YES----|----|
