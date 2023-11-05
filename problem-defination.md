@@ -58,7 +58,7 @@ the machine energy efficient is must, it should be less noisy and vibration redu
 |4|machine must be eco friendly|
 |5|scraped product must be compatible|
 
-### Problem Definition version 1.2:
+### Problem Definition version 1.3:
 The sorting machine can be automatic or manual, it should be user friendly, able to be adaptable to changing sorting requirements,
 the machine energy efficient is must, it should be less noisy and vibration reductive. Its cost should not exceed 3000, dimensions of the machine must be 2ft*2ft*2ft, colour of machine should be in  black, weight of machine should be less than 7 kg, must be delivered within 3 months. The machine must be Non portable, it should be remote controlled, special feature like ai must be added, machine must be eco friendly, and the scraped product must be compatible.
 
