@@ -22,7 +22,7 @@ SCRAP DEALS WANTS A MACHINE TO SORT DIFFERENT SCRAP MATERIALS
 
 
 
-### Problem Definition version 1.1:
+
 ## 1.2 identifying clients objectives
 |sl.no|objectives|
 |-----|----------|
@@ -32,5 +32,20 @@ SCRAP DEALS WANTS A MACHINE TO SORT DIFFERENT SCRAP MATERIALS
 |4|energy efficient is must|
 |5|less noise and vibration reductive|
 
+### Problem Definition version 1.1:
 The machine can be automatic or manual, it should be user friendly, able to be adaptable to changing sorting requirements,
 the machine energy efficient is must, it should be less noisy and vibration reductive.
+
+## 1.3 indentify constraints
+|sl.no|constraints|
+|-----|-----------|
+|1|should not exceed 3000|
+|2|dimensions must be 2ft*2ft*2ft|
+|3|colour of machine should be in all black|
+|4|weight of machine should be less than 7 kg|
+|5|must be delivered within 3 months|
+
+### Problem Definition version 1.2:
+The sorting machine can be automatic or manual, it should be user friendly, able to be adaptable to changing sorting requirements,
+the machine energy efficient is must, it should be less noisy and vibration reductive. Its cost should not exceed 3000, dimensions of the machine must be 2ft*2ft*2ft, colour of machine should be in  black, weight of machine should be less than 7 kg, must be delivered within 3 months.
+
