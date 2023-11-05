@@ -49,7 +49,7 @@ the machine energy efficient is must, it should be less noisy and vibration redu
 The sorting machine can be automatic or manual, it should be user friendly, able to be adaptable to changing sorting requirements,
 the machine energy efficient is must, it should be less noisy and vibration reductive. Its cost should not exceed 3000, dimensions of the machine must be 2ft*2ft*2ft, colour of machine should be in  black, weight of machine should be less than 7 kg, must be delivered within 3 months.
 
-## establish functions 
+## 1.3 establish functions 
 |sl.no|functions|
 |-----|---------|
 |1|non portable|
