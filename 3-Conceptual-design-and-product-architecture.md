@@ -7,7 +7,9 @@
 # Selection of Means For Each Concept 
 |serial no | subfunction |means1 | means2| means3| means4|
 |----------|-------------|-------|-------|-------|-------|
-|1         |sensor used  |       |       |       |       |
+|1         |sensor used  |    
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185736/4bdf0928-5a6e-48be-a68a-06064e3c4fb4)
+   |       |       |       |
 |2         |scrap movement|      |       |       |       |
 |3         |indications  |       |       |       |       |       
 |4         |motor to be use|     |       |       |       |                    
