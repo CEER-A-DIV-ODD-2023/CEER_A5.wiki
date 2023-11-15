@@ -5,7 +5,7 @@
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/3e9fea43-24c0-4df5-8764-5c79db41618f)
 # Morphological Chart
 # Selection of Means For Each Concept 
-[Doc1.docx](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/files/13366656/Doc1.docx)
+[chart.pdf](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/files/13366705/chart.pdf)
 
 # Concept Selection
 Concept Design 1 Nilamma
