@@ -35,6 +35,14 @@ SCRAP DEALS WANTS A MACHINE TO SORT DIFFERENT SCRAP MATERIALS
 ### Problem Definition version 1.1:
 The machine can be automatic or manual, it should be user friendly, able to be adaptable to changing sorting requirements,
 the machine energy efficient is must, it should be less noisy and vibration reductive.
+# basic survey and requirements
+|sl.no|observation from survey|requirements|
+|-----|-----------------------|------------|
+|1|weight of the machine|lightweight|
+|2|accuracy|should be accurate to distinguish similar objects|
+|3|reliability and durability|should withstand continuous operations and handle the demands|
+|4|safety|it should have proper guarding and emergency stop buttons|
+|5|cost efficient|must bewithin the budget|
 
 ## 1.3 indentify constraints
 |sl.no|constraints|
