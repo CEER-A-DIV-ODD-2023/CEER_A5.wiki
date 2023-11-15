@@ -23,7 +23,7 @@ Concept Design 3 Naveen
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/d4866bdc-7b43-4efb-bab7-339a61151363)
 Concept Design 3 Adnan
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/abf6f69d-583b-4c6a-9802-2101a773123f)
-![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185736/9843f45d-8fb4-47ad-b32a-c8da03e6cdd0)
+
 
 
 
