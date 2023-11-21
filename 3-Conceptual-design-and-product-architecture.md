@@ -5,8 +5,8 @@
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/3e9fea43-24c0-4df5-8764-5c79db41618f)
 # Morphological Chart
 # Selection of Means For Each Concept 
-| Sub function | Means 1| Means 2| Means 3| Means 4|
-|--------------|--------|--------|--------|--------|
+|serial no| Sub function | Means 1| Means 2| Means 3| Means 4|
+|---------|--------------|--------|--------|--------|--------|
 |1| Sensors Used| Ultrasonic Sensors| HC 05| IR Sensors| Proximity Sensors|
 | |             | ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/82be8064-325f-4a4a-874f-5de0e6455245)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/4fda17ea-5c74-4d74-b7cc-38a69e65ea61)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/40e0a795-4ecc-4304-9365-971d93dddc4f)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/2f715190-0eb9-4156-9dce-0fd0c8639681)|
 |2| Scrap Movement| Rubber Conveyor| Plastic Belt| Conveyer Belt| Slider|
