@@ -5,6 +5,15 @@
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/3e9fea43-24c0-4df5-8764-5c79db41618f)
 # Morphological Chart
 # Selection of Means For Each Concept 
+| Sub function | Means 1| Means 2| Means 3| Means 4|
+|--------------|--------|--------|--------|--------|
+|1| Sensors Used| Ultrasonic Sensors| HC 05| IR Sensors| Proximity Sensors|
+| |             | ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/82be8064-325f-4a4a-874f-5de0e6455245)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/4fda17ea-5c74-4d74-b7cc-38a69e65ea61)|
+
+
+|2| Scrap Movement|
+|3| Indications|
+|4| Motor to be Used|
 
 
 Concept Selection
