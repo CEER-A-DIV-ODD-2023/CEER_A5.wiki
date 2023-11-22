@@ -19,7 +19,15 @@
 | |              |![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/5b7366b6-67e3-4c9a-b7f4-69a0bbcb044d)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/77f09458-71d6-4acc-93bc-743d77d17675)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/d9161eb4-356a-4245-9821-69c39744eeb3)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/5287fe70-f46d-4863-a251-8184eb3fab9e)|
 |6| Output Collector| Acrylic sheet | Foam sheet | Acrylic Sheet | Foam sheet|
 | |                 |![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/fbc58626-6235-457d-bbda-e387b97fc28d)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/bc50bd6a-6ed2-4c97-ab64-260e7bcae2d3)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/fd86ac8c-4c9c-49a5-a628-1cf37e09eed6)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/3fe69f84-5b78-4c73-90d4-536997fbad29)|
-
+# Concept Selection
+Concept Design 1 Nilamma
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/d80d5d28-2c61-43f0-9329-d06bcc5d863b)
+Concept Design 2 Varun
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/40178433-3236-4f24-9cef-df291eaa813f)
+Concept Design 3 Naveen
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/d4866bdc-7b43-4efb-bab7-339a61151363)
+Concept Design 3 Adnan
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/abf6f69d-583b-4c6a-9802-2101a773123f)
 #  Engineering Design 3
 TASK-1 ASSIGN WEIGHTS TO THE OBJECTS
 |OBJECTIVES| WEIGHTS|
@@ -41,19 +49,21 @@ TASK-2 PUGH CHART FOR 4 ALTERNATIVES DESIGNS SHOW
 |Score(+)                  |        |         |         |         |         |
 |Score(-)                 |        |         |         |         |         |
 |Total             |           |         |          |         |        |
+# Subsystem Interaction Details
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/71a16871-086c-46d4-a944-86f907df3618)
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/5f06d66b-2619-462f-ad02-d4495fb3959c)
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/d41f98a6-6ce3-4f46-a99f-5e68433ad225)
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/fad32de2-2005-4e65-aadc-3e0dccb5ab75)
+
   
 
        
 
-Concept Selection
-Concept Design 1 Nilamma
-![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/d80d5d28-2c61-43f0-9329-d06bcc5d863b)
-Concept Design 2 Varun
-![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/40178433-3236-4f24-9cef-df291eaa813f)
-Concept Design 3 Naveen
-![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/d4866bdc-7b43-4efb-bab7-339a61151363)
-Concept Design 3 Adnan
-![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/abf6f69d-583b-4c6a-9802-2101a773123f)
+
+
+
+
+
 
 
 
