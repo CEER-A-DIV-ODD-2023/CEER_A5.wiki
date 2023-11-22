@@ -1,4 +1,4 @@
-# Engineering Design 3
+# Engineering Design 2
 # Function Tree
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/ed519b79-abf3-4fae-ba10-49005c3c0674)
 # Function Clustering
@@ -19,6 +19,28 @@
 | |              |![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/5b7366b6-67e3-4c9a-b7f4-69a0bbcb044d)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/77f09458-71d6-4acc-93bc-743d77d17675)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/d9161eb4-356a-4245-9821-69c39744eeb3)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/5287fe70-f46d-4863-a251-8184eb3fab9e)|
 |6| Output Collector| Acrylic sheet | Foam sheet | Acrylic Sheet | Foam sheet|
 | |                 |![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/fbc58626-6235-457d-bbda-e387b97fc28d)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/bc50bd6a-6ed2-4c97-ab64-260e7bcae2d3)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/fd86ac8c-4c9c-49a5-a628-1cf37e09eed6)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/3fe69f84-5b78-4c73-90d4-536997fbad29)|
+
+#  Engineering Design 3
+TASK-1 ASSIGN WEIGHTS TO THE OBJECTS
+|OBJECTIVES| WEIGHTS|
+|----------|--------|
+|          |        |
+|          |        | 
+|          |        |
+|          |        | 
+|          |        |
+
+TASK-2 PUGH CHART FOR 4 ALTERNATIVES DESIGNS SHOW
+|Design Objectives |Weights | Design-1| Design-2| Design-3| Design-4|
+|------------------|--------|---------|---------|---------|---------|
+|                  |        |         |         |         |         |
+|                  |        |         |         |         |         | 
+|                  |        |         |         |         |         |
+|                  |        |         |         |         |         |
+|                  |        |         |         |         |         |
+|                  |        |         |         |         |         | 
+|                  |        |         |         |         |         |
+|                  |        |         |         |         |         |
 
 
 Concept Selection
