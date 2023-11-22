@@ -1,9 +1,9 @@
 *
-# team description
-### team number : A5
-### mentor name : ramesh katti
-### need statement : 
-|SL.No|NAME|BRANCH|PLACE|PHOTO|
+# Team description
+### Team number : A5
+### Mentor name : Ramesh katti
+### Need statement : 
+|PHOTO|NAME|BRANCH|PLACE|PHOTO|
 |-----|----|------|-----|-----|
 |!.|VARUN MANAGUTTI|CV|BELAGAVI|!
 ![WhatsApp Image 2023-10-15 at 9 18 07 PM](https://github.com/Varunmanagutti/Varun_123/assets/146185736/91539edb-abc9-4b71-aad1-ca7b951be23a)
