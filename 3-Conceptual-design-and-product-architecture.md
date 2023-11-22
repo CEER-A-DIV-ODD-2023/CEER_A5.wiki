@@ -24,24 +24,26 @@
 TASK-1 ASSIGN WEIGHTS TO THE OBJECTS
 |OBJECTIVES| WEIGHTS|
 |----------|--------|
-|          |        |
-|          |        | 
-|          |        |
-|          |        | 
-|          |        |
+|safety|        |
+|Ease of use         |        | 
+|Cost          |        |
+|Use of standard parts          |        | 
+|portability          |        |
 
 TASK-2 PUGH CHART FOR 4 ALTERNATIVES DESIGNS SHOW
 |Design Objectives |Weights | Design-1| Design-2| Design-3| Design-4|
 |------------------|--------|---------|---------|---------|---------|
-|                  |        |         |         |         |         |
-|                  |        |         |         |         |         | 
-|                  |        |         |         |         |         |
-|                  |        |         |         |         |         |
-|                  |        |         |         |         |         |
-|                  |        |         |         |         |         | 
-|                  |        |         |         |         |         |
-|                  |        |         |         |         |         |
+|safety|               |        |         |         |         |         |
+|Ease of use|        |         |         |         |         | 
+|Cost|        |         |         |         |         |
+|Use of standard parts|        |         |         |         |         |
+|portability|        |         |         |         |         |               
+|Score(+)                  |        |         |         |         |         |
+|Score(-)                 |        |         |         |         |         |
+|Total             |           |         |          |         |        |
+  
 
+       
 
 Concept Selection
 Concept Design 1 Nilamma
