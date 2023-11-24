@@ -29,26 +29,14 @@ Concept Design 3 Naveen
 Concept Design 3 Adnan
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/abf6f69d-583b-4c6a-9802-2101a773123f)
 #  Engineering Design 3
-TASK-1 ASSIGN WEIGHTS TO THE OBJECTS
-|OBJECTIVES| WEIGHTS|
-|----------|--------|
-|safety|        |
-|Ease of use         |        | 
-|Cost          |        |
-|Use of standard parts          |        | 
-|portability          |        |
+TASK-1 ASSIGN WEIGHTS TO THE OBJETIVES
+# PUGH CHART
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/fb90cbcf-cb6b-4dab-a1af-668a53a0f653)
+# Justification for the scores given
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/70a63f09-bb4e-4a34-b902-7ff0623108b9)
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/c39c88cc-0ddb-4852-b5a0-4d52c5016afe)
 
-TASK-2 PUGH CHART FOR 4 ALTERNATIVES DESIGNS SHOW
-|Design Objectives |Weights | Design-1| Design-2| Design-3| Design-4|
-|------------------|--------|---------|---------|---------|---------|
-|safety|               |        |         |         |         |         |
-|Ease of use|        |         |         |         |         | 
-|Cost|        |         |         |         |         |
-|Use of standard parts|        |         |         |         |         |
-|portability|        |         |         |         |         |               
-|Score(+)                  |        |         |         |         |         |
-|Score(-)                 |        |         |         |         |         |
-|Total             |           |         |          |         |        |
+
 # Subsystem Interaction Details
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/71a16871-086c-46d4-a944-86f907df3618)
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/5f06d66b-2619-462f-ad02-d4495fb3959c)
