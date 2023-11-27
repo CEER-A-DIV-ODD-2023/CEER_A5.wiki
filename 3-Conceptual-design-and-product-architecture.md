@@ -15,7 +15,8 @@
 | |            |![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/6e2a405d-c060-4a13-bd74-cf91b72f9be4)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/b9dd10e5-5ee3-43a6-b40b-bb07bbbeeccf)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/26f524ec-c8b2-45ed-9143-bff6db09a4c6)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/00e29cc4-3885-417b-bbf0-75fa7f5d5520)|
 |4| Motor to be Used|Servo Motor| DC Motor|  
 |               ||![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/a0364414-b708-494a-968d-bcd5147fa3f3)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/503f3005-c128-4add-b608-fbeca69f46d4)|
-|5|
+|5|acylic sheet|
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/a9c88080-c97e-4aba-88f1-31a99458a920)
 
 # Concept Selection
 Concept Design 1 Nilamma
