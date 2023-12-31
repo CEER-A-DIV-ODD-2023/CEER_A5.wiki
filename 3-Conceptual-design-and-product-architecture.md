@@ -5,18 +5,18 @@
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/3e9fea43-24c0-4df5-8764-5c79db41618f)
 # Morphological Chart
 # Selection of Means For Each Concept 
-|serial no| Sub function | Means 1| Means 2| Means 3| Means 4|
-|---------|--------------|--------|--------|--------|--------|
-|1| Sensors Used| Ultrasonic Sensors| HC 05| IR Sensors| Proximity Sensors|
-| |             | ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/82be8064-325f-4a4a-874f-5de0e6455245)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/4fda17ea-5c74-4d74-b7cc-38a69e65ea61)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/40e0a795-4ecc-4304-9365-971d93dddc4f)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/2f715190-0eb9-4156-9dce-0fd0c8639681)|
-|2| Scrap Movement| Rubber Conveyor| Plastic Belt| Conveyer Belt| Slider|
-| |               | ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/2a296dcf-e007-4902-9258-808a7a819e04)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/a1f72fd0-9623-43f9-b7cc-5ba3eff416d3)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/0fd92965-f183-41b7-a9fa-1d3171d90751)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/f0aed780-9059-46b1-b328-9e6213f029c3)|
-|3| Indications| LED| | LCD Display| Buzzer|
-| |            |![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/6e2a405d-c060-4a13-bd74-cf91b72f9be4)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/b9dd10e5-5ee3-43a6-b40b-bb07bbbeeccf)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/26f524ec-c8b2-45ed-9143-bff6db09a4c6)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/00e29cc4-3885-417b-bbf0-75fa7f5d5520)|
-|4| Motor to be Used|Servo Motor| DC Motor|  
-|               ||![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/a0364414-b708-494a-968d-bcd5147fa3f3)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/503f3005-c128-4add-b608-fbeca69f46d4)|
-|5|acylic sheet|
-![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146185997/a9c88080-c97e-4aba-88f1-31a99458a920)
+|serial no| Sub function | Means 1| Means 2| Mean 3| Mean 4|
+|--------|--------------|--------|--------|--------|-------|
+|1|Sensor used|proximity sensor |Ir sensor|Ultrasonic sensor|Hc 05 blutooth sensor|
+|||![motor](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/05b3bdbd-a640-4c9e-890d-dc27c3439c5e)|![ir](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/136446c4-6ef9-47f6-b4d2-40e4fe2197bc)|![alt (3)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/d4186114-ebc9-45e2-beee-9d6f8d772fd9)|![Screenshot 2023-12-31 224113](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/be2e4c8b-41fe-4b2e-9076-045bef9b2772)|
+|2|Scrap Movement|Conveyor belt|Rubber conveyor belt|conveyor belt|
+|||![ssss (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/5c587750-af50-48d8-a0b1-f9c589cb5f54)|![1 (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/4d4a44a6-0761-4c22-982a-00b49e73b3a1)|![2 (7)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/c3dd4853-66b2-40a3-81fc-aeaff4cb5ba0)|
+|3|Motor used|dc motor |settper motor|servo motor|
+|||![dc](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/67706a09-924a-4a3d-8d8f-751f42fe4a66)|![123](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/0faff284-a1d3-4643-a1e4-7a5b45ec5396)|![ser](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/f543e6a3-4059-453a-9479-1b04d0e10b7f)|
+|4|Material used|Acrylic sheet|Foam sheet|
+|||![art (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/5853da0f-f413-4568-a599-ceb80b943380)|![f](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/05936a63-817e-4a2a-9c85-39c9e6543972)|
+
+
 
 # Concept Selection
 Concept Design 1 Nilamma
