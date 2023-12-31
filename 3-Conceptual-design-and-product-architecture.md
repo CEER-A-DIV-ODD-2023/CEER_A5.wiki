@@ -20,12 +20,14 @@
 
 # Concept Selection
 Concept Design 1 Nilamma
-![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/d80d5d28-2c61-43f0-9329-d06bcc5d863b)
+
+![sort](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/ff857e9f-5ff4-48dc-8061-2ec26650522e)
+
 Concept Design 2 Varun
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/40178433-3236-4f24-9cef-df291eaa813f)
 Concept Design 3 Naveen
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/d4866bdc-7b43-4efb-bab7-339a61151363)
-Concept Design 3 Adnan
+Concept Design 4 Adnan
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/abf6f69d-583b-4c6a-9802-2101a773123f)
 #  Engineering Design 3
 # TASK-1 ASSIGN WEIGHTS TO THE OBJETIVES
