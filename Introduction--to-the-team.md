@@ -1,15 +1,16 @@
 *
 # Team description
 ### Team number : A5
-### Mentor name : Ramesh katti
-### Need statement : 
-|PHOTO|NAME|BRANCH|PLACE|PHOTO|
-|-----|----|------|-----|-----|
-|!.|VARUN MANAGUTTI|CV|BELAGAVI|!
-![WhatsApp Image 2023-10-15 at 9 18 07 PM](https://github.com/Varunmanagutti/Varun_123/assets/146185736/91539edb-abc9-4b71-aad1-ca7b951be23a)
-|2.|NAVEEN|CV|BADAMI|
-![WhatsApp Image 2023-10-15 at 9 24 29 PM](https://github.com/Varunmanagutti/Varun_123/assets/146185736/0e6b0c94-a7cc-4239-a9d7-02c1b373de6c)
-|3.|ADNAN ATTAR|MH|BELAGAVI|
-![WhatsApp Image 2023-10-15 at 9 27 11 PM](https://github.com/Varunmanagutti/Varun_123/assets/146185736/3ada5437-4dce-46bf-bd4d-df69190d7690)
-|4.|NILAMMA|CH|BELAGAVI|
-![WhatsApp Image 2023-10-15 at 9 30 01 PM](https://github.com/Varunmanagutti/Varun_123/assets/146185736/52b3c793-87e2-4328-a603-8328389d527e)
+### Mentor name : Prof Ramesh katti
+### Need statement : Automatic Sorting Machine
+|serial no|NAME|BRANCH|PLACE|PHOTO|
+|-----    |----|------|-----|-----|
+|1|Varun Managutti|Civil|Belagavi|![Screenshot 2023-12-31 145740](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/551df0dc-c3be-4006-9e62-29e21d326fc5)|
+|2|Nilamma S Veerapur|chemical|Belagavi|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/d7fa8356-c7b2-4d21-87d4-53183f4e6cd4)|
+|3|Naveen Navi|Civil|Badami|![all group photos](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/c7acf8c0-b55b-4fca-bacb-eb5cbec4bd90)|
+|4|Adnan Attar|Mechanical|Belagavi|
+
+
+
+
+
