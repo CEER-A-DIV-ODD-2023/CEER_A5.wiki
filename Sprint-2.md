@@ -1,5 +1,7 @@
 # Circuit Diagram
-![exploration circuit diagram (2)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/d4b31de7-0f92-4e7c-a8fa-fbe8c01078f1)
+![sonu (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/59650389-1b9d-425f-be02-9404c8d1e0c5)
+
+
 
 # physical implementation 
 
