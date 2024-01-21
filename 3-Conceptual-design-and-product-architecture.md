@@ -1,8 +1,10 @@
 # Engineering Design 2
 # Function Tree
-![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/ed519b79-abf3-4fae-ba10-49005c3c0674)
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/6706fed2-b74b-420a-b87a-54becfe59938)
+
 # Function Clustering
-![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/3e9fea43-24c0-4df5-8764-5c79db41618f)
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/55e54048-2db6-4091-93e1-14a398d05779)
+
 # Morphological Chart
 # Selection of Means For Each Concept 
 |serial no| Sub function | Means 1| Means 2| Mean 3| Mean 4|
