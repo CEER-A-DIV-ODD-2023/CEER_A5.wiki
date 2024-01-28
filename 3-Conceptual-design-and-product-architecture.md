@@ -1,5 +1,5 @@
 # Engineering Design 2
-# Function Tree
+# # Function Tree
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/6706fed2-b74b-420a-b87a-54becfe59938)
 
 # Function Clustering
@@ -80,10 +80,10 @@ Concept Design 4 Adnan
  # Activity2.1:subsystem list
  |SL NO|SUBSYSTEM|
  |-----|---------|
- |1|Sorting mechanism |
- |2|output conveyors|
+ |1|Sorting Mechanism |
+ |2|output conyers|
  |3|control system|
- |4|Sensor belt|
+ |4|Sensoe belt|
 # Activity 2.2:Ineraction Details
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/71a16871-086c-46d4-a944-86f907df3618)
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A5/assets/146190238/5f06d66b-2619-462f-ad02-d4495fb3959c)
